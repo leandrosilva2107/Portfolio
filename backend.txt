@@ -1,0 +1,11 @@
+------------------------------------ ENTRAR EM CONTACTO -----------------------------------------
+
+Crie uma conta gratuita em https://formspree.io.
+Crie um novo formulário e copie o endpoint fornecido (exemplo: https://formspree.io/f/xxxxxxx).
+No código, substitua o valor de action="https://formspree.io/f/xxxxxxx" pelo seu endpoint.
+Valide seu e-mail na plataforma para começar a receber as mensagens.
+
+code - @#21Leandro21@#
+mail - leandro.silva@ua.pt
+
+-------------------------------------------------------------------------------------------------

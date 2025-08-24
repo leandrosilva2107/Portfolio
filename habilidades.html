@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habilidades de Leandro Silva</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(120deg, #f5f7fa 0%, #e0e7ff 100%);
+            color: #23263a;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2.5rem 1rem 2rem 1rem;
+        }
+        .skills-header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            background: #fff;
+            box-shadow: 0 2px 12px rgba(99,102,241,0.07);
+            z-index: 100;
+            padding: 0.7rem 0 0.3rem 0;
+        }
+        .skills-header-content {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        .skills-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #6366f1;
+            letter-spacing: 1px;
+        }
+        .skills-nav {
+            display: flex;
+            gap: 1.2rem;
+            justify-content: center;
+            margin-top: 0.3rem;
+            margin-bottom: 0.2rem;
+        }
+        .skills-nav a {
+            color: #6366f1;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.08rem;
+            padding: 0.4em 1em;
+            border-radius: 20px;
+            transition: background 0.18s, color 0.18s;
+            display: flex;
+            align-items: center;
+            gap: 0.4em;
+        }
+        .skills-nav a:hover, .skills-nav a.active {
+            background: #eef2ff;
+            color: #374151;
+        }
+        h1 {
+            text-align: center;
+            color: #6366f1;
+            font-size: 2.7rem;
+            margin-bottom: 0.5rem;
+        }
+        .subtitle {
+            text-align: center;
+            color: #374151;
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+        }
+        .skills-section {
+            margin-bottom: 2.5rem;
+        }
+        .skills-section h2 {
+            color: #6366f1;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid #6366f1;
+            padding-left: 0.7rem;
+        }
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+        }
+        .skill-badge {
+            background: #eef2ff;
+            color: #6366f1;
+            padding: 0.5rem 1.2rem;
+            border-radius: 20px;
+            font-size: 1rem;
+            font-weight: 600;
+            box-shadow: 0 2px 8px rgba(99,102,241,0.07);
+            margin-bottom: 0.3rem;
+            transition: background 0.2s, color 0.2s;
+        }
+        .skill-badge:hover {
+            background: #6366f1;
+            color: #fff;
+        }
+        .skill-details {
+            margin-top: 0.7rem;
+            color: #374151;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+        .back-link {
+            display: inline-block;
+            margin: 2rem 0 0 0;
+            color: #6366f1;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border-radius: 20px;
+            padding: 0.5rem 1.2rem;
+            background: #eef2ff;
+            transition: background 0.2s, color 0.2s;
+        }
+        .back-link:hover {
+            background: #6366f1;
+            color: #fff;
+        }
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .skills-list { flex-direction: column; gap: 0.3rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- header removido -->
+    <div class="container">
+        <h1 style="display:flex;align-items:center;justify-content:center;gap:0.5em;font-size:2.2rem;">
+            <span style="font-size:2rem;color:#6366f1;font-weight:800;vertical-align:middle;">&#9881;</span>
+            Habilidades de Leandro Silva
+        </h1>
+        <div class="subtitle">Veja em detalhe as minhas competências técnicas e interpessoais</div>
+
+        <div class="skills-section" id="linguagens">
+            <h2><svg width="24" height="24" style="vertical-align:middle;fill:#6366f1;margin-right:0.5em;" viewBox="0 0 24 24"><path d="M9.5 7A2.5 2.5 0 1 1 7 9.5 2.5 2.5 0 0 1 9.5 7m0-2A4.5 4.5 0 1 0 14 9.5 4.5 4.5 0 0 0 9.5 5zM14 17v-1a4 4 0 0 0-8 0v1z"/></svg>Linguagens de Programação</h2>
+            <div class="skills-list">
+                <span class="skill-badge">Python</span>
+                <span class="skill-badge">Java</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">SQL</span>
+                <span class="skill-badge">Bash</span>
+                <span class="skill-badge">C</span>
+                <span class="skill-badge">CSS3</span>
+                <span class="skill-badge">HTML5</span>
+            </div>
+            <div class="skill-details">
+                Experiência em desenvolvimento de aplicações web, scripts, automação e projetos acadêmicos.<br>
+                Destaque para Python (projetos de simulação, automação e web), Java (orientação a objetos) e JavaScript (interatividade web).
+            </div>
+        </div>
+
+        <div class="skills-section" id="ferramentas">
+            <h2><svg width="24" height="24" style="vertical-align:middle;fill:#6366f1;margin-right:0.5em;" viewBox="0 0 24 24"><path d="M21.7 13.35l-2.06-2.06a1 1 0 0 0-1.41 0l-1.06 1.06-2.12-2.12 1.06-1.06a1 1 0 0 0 0-1.41l-2.06-2.06a1 1 0 0 0-1.41 0l-1.06 1.06-2.12-2.12 1.06-1.06a1 1 0 0 0 0-1.41L10.65 2.3a1 1 0 0 0-1.41 0l-7.94 7.94a1 1 0 0 0 0 1.41l2.06 2.06a1 1 0 0 0 1.41 0l1.06-1.06 2.12 2.12-1.06 1.06a1 1 0 0 0 0 1.41l2.06 2.06a1 1 0 0 0 1.41 0l1.06-1.06 2.12 2.12-1.06 1.06a1 1 0 0 0 0 1.41l2.06 2.06a1 1 0 0 0 1.41 0l7.94-7.94a1 1 0 0 0 0-1.41z"/></svg>Ferramentas e Tecnologias</h2>
+            <div class="skills-list">
+                <span class="skill-badge">Firebase</span>
+                <span class="skill-badge">AutoCAD</span>
+                <span class="skill-badge">PyMOL</span>
+                <span class="skill-badge">Git</span>
+                <span class="skill-badge">Microsoft Office</span>
+                <span class="skill-badge">Edição de vídeo</span>
+                <span class="skill-badge">Edição de imagem</span>
+            </div>
+            <div class="skill-details">
+                Utilização de ferramentas para desenvolvimento, versionamento, modelagem, visualização científica e produção de conteúdo digital.
+            </div>
+        </div>
+
+        <div class="skills-section" id="outras">
+            <h2><svg width="24" height="24" style="vertical-align:middle;fill:#6366f1;margin-right:0.5em;" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 17.93V20a1 1 0 0 1-2 0v-0.07A8 8 0 0 1 4.07 13H4a1 1 0 0 1 0-2h0.07A8 8 0 0 1 11 4.07V4a1 1 0 0 1 2 0v0.07A8 8 0 0 1 19.93 11H20a1 1 0 0 1 0 2h-0.07A8 8 0 0 1 13 19.93z"/></svg>Outras Competências</h2>
+            <div class="skills-list">
+                <span class="skill-badge">Raciocínio lógico</span>
+                <span class="skill-badge">Resolução de problemas</span>
+                <span class="skill-badge">Comunicação eficaz</span>
+                <span class="skill-badge">Trabalho em equipa</span>
+                <span class="skill-badge">Flexibilidade e adaptabilidade</span>
+            </div>
+            <div class="skill-details">
+                Facilidade em aprender novas tecnologias, colaborar em grupo, comunicar ideias e adaptar-me a diferentes contextos e desafios.
+            </div>
+        </div>
+
+
+        <div class="skills-section" id="idiomas">
+            <h2><svg width="24" height="24" style="vertical-align:middle;fill:#6366f1;margin-right:0.5em;" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 17.93V20a1 1 0 0 1-2 0v-0.07A8 8 0 0 1 4.07 13H4a1 1 0 0 1 0-2h0.07A8 8 0 0 1 11 4.07V4a1 1 0 0 1 2 0v0.07A8 8 0 0 1 19.93 11H20a1 1 0 0 1 0 2h-0.07A8 8 0 0 1 13 19.93z"/></svg>Idiomas</h2>
+            <div class="skills-list">
+                <span class="skill-badge">Português (Nativo)</span>
+                <span class="skill-badge">Inglês (Intermédio-Alto) (B2)</span>
+                <span class="skill-badge">Francês (Elementar) (A2)</span>
+                <span class="skill-badge">Espanhol (Básico) (A1)</span>
+            </div>
+            <div class="skill-details">
+                Comunicação fluente em português, boa compreensão e produção em inglês, noções básicas de francês e espanhol.
+            </div>
+        </div>
+    <a href="menu.html#skills" class="back-link">&larr; Voltar ao Portfólio</a>
+    </div>
+</body>
+</html>
